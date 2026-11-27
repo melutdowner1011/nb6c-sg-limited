@@ -1,0 +1,7 @@
+# 公開不要な作業・旧オーディオファイル
+title-questionnaire.html
+audio/mx5-samples.js
+audio/mx5-low-loop.mp3
+audio/mx5-high-loop.mp3
+.DS_Store
+Thumbs.db
