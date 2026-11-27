@@ -1,2 +1,4 @@
+# HTML内の <meta name="robots" content="noindex, nofollow, noarchive, noimageindex"> を
+# 検索エンジンに確実に読み取らせるため、巡回自体は許可する
 User-agent: *
-Disallow: /
+Allow: /
